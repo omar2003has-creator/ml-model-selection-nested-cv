@@ -1,0 +1,4 @@
+Metric,Random Forest,Decision Tree
+Inner best_score_ (mean),0.4970,0.4768
+Outer nested CV score (mean),0.4931,0.4741
+Gap (inner - outer),0.0039,0.0026
